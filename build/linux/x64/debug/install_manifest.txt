@@ -1,0 +1,15 @@
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/sandjiapp
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin.json
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/oliver/Downloads/sandjiapp/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
