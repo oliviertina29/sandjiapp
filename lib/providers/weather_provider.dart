@@ -112,4 +112,12 @@ class WeatherProvider with ChangeNotifier {
       }
     });
   }
+
+  // Method to clear weather data and return to search screen
+  void clearWeather() {
+    _currentWeather = null;
+    _forecast = null;
+    _error = null;
+    notifyListeners();
+  }
 }
